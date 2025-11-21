@@ -1,0 +1,7 @@
+bot\SampleExcelBot$1.class
+producer\ExcelProducer.class
+bot\SampleExcelBot$VoucherRow.class
+bot\SampleExcelBot$TemplateRow.class
+bot\SampleExcelBot.class
+consumer\ExcelConsumer.class
+bot\SampleExcelBot$Rule.class
